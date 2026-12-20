@@ -45,6 +45,6 @@ Your site already hosts another app, so **merge, don't replace**:
 - `.env.admob`: `VITE_PRIVACY_URL=<the privacy.html URL>`, then rebuild the app. Settings → General then
   shows a *Privacy policy* button.
 - In `hordebreak/index.html`, the Play button already points to
-  `https://play.google.com/store/apps/details?id=com.hordebreak.game`; it works once the app is public.
+  `https://play.google.com/store/apps/details?id=com.horizondevio.hordebreak`; it works once the app is public.
 
 Whenever the policy changes, update the date at the top and push again. Play keeps using the same URL.
