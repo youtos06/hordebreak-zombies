@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hordebreak – Zombie survival</title>
+<meta name="description" content="Hordebreak: a top-down pixel-art zombie survival game. 100 levels, 10 bosses, 18 weapons, and a mode where you play as the zombie.">
+<link rel="icon" href="icon.png">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 system-ui, "Segoe UI", sans-serif; color: #f4f1ea; background: #14121c; }
+  main { max-width: 860px; margin: 0 auto; padding: 32px 20px 48px; }
+  header { display: flex; align-items: center; gap: 20px; }
+  header img { width: clamp(64px, 18vw, 96px); height: clamp(64px, 18vw, 96px); border-radius: 22px; image-rendering: pixelated; }
+  h1 { margin: 0; font: bold clamp(30px, 9vw, 44px) "Trebuchet MS", "Segoe UI", sans-serif; letter-spacing: .5px; color: #f4f1ea; text-shadow: 3px 3px 0 #8a1219; }
+  .tag { margin: 2px 0 0; color: #f2b134; font-weight: 700; letter-spacing: 1px; }
+  .shot { width: 100%; border-radius: 12px; margin: 28px 0 20px; border: 3px solid #3a3450; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin: 24px 0; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 10px; font-weight: 700; text-decoration: none; }
+  .primary { background: #f2b134; color: #1b1622; }
+  .secondary { border: 2px solid #3a3450; color: #f4f1ea; }
+  footer { margin-top: 36px; color: #9a94b0; font-size: 14px; }
+  footer a { color: #c9c3da; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Hordebreak icon">
+    <div>
+      <h1>HORDEBREAK</h1>
+      <p class="tag">SURVIVE THE SWARM</p>
+    </div>
+  </header>
+
+  <img class="shot" src="screenshot.jpg" alt="Hordebreak gameplay: the player fights a zombie horde in Ground Zero">
+
+  <p>A top-down pixel-art zombie survival game for Android. Fight your way across a world map overrun by the dead.</p>
+  <ul>
+    <li>100 levels in 10 regions, with missions that keep changing</li>
+    <li>10 giant bosses, from the Butcher to the Overmind</li>
+    <li>18 weapons to unlock and upgrade</li>
+    <li>Outbreak mode: play as Patient Zero and build your own horde</li>
+    <li>English, Arabic, French, Spanish and Italian</li>
+    <li>Free to play. Coins are earned only, never sold. For players aged 13 and up.</li>
+  </ul>
+
+  <div class="buttons">
+    <!-- Works once the app is public on Google Play. -->
+    <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.hordebreak.game">Available on Google Play</a>
+    <a class="btn secondary" href="privacy.html">Privacy policy</a>
+  </div>
+
+  <footer>
+    EL Housni · <a href="mailto:horizendevio@gmail.com">horizendevio@gmail.com</a> · <a href="privacy.html">Privacy policy</a>
+  </footer>
+</main>
+</body>
+</html>
