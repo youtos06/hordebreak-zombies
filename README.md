@@ -14,8 +14,8 @@ site/
 
 ## 1. Fill in the blanks
 
-The name (EL Housni), contact email and effective date are filled in. Only `app-ads.txt` still needs
-your AdMob publisher ID in place of `pub-0000000000000000`. When the policy changes, update its date.
+The name (EL Housni), contact email, effective date and the AdMob publisher ID in `app-ads.txt`
+are all filled in. When the policy changes, update its date.
 
 ## 2. Publish on your existing GitHub Pages site
 

@@ -2,8 +2,8 @@
 # It must be served at the ROOT of the developer website entered in Play Console,
 # for example https://<your-username>.github.io/app-ads.txt
 #
-# Replace pub-0000000000000000 with your AdMob publisher ID
+# The pub- number is the AdMob publisher ID
 # (AdMob: Apps > View all apps > app-ads.txt, or Settings > Account information).
 # One line covers every app on this AdMob account, so your other app is covered too.
 # If your other app uses another ad network, keep its lines in this file as well.
-google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-8470003524789035, DIRECT, f08c47fec0942fa0
